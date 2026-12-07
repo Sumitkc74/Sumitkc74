@@ -106,11 +106,14 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Parallax-Eval**](https://github.com/Sumitkc74/Parallax-Eval) | Cross-lingual LLM safety evaluation benchmark (80 paired prompts) exposing a 56.4-point refusal gap (Nepali 38.2% vs. English 94.6%). Implemented Judge-Critic-Arbiter agents with McNemar tests, bootstrap 95% CIs, and a hybrid defense cutting the gap to 3.2 points (+15 ms latency). | `Python` `FastAPI` `LangGraph` `RAG` `PostgreSQL` |
-| [**MealMate.ai**](https://github.com/Sumitkc74/Mealmate.ai) | Full-stack AI meal planning platform with a hybrid recommender (TF-IDF, LSA, collaborative filtering) placing target recipes within top 5 results. Features Gemini cooking assistance, pantry parsing, and vision-based ingredient capture. | `React` `Node.js` `FastAPI` `PostgreSQL` `Tailwind` |
-| [**CarePolicyGuard**](https://github.com/Sumitkc74/CarePolicyGuard) | Policy-aware clinical coverage verification system checking patient records against Medicare (CMS) coverage rules for prior-authorization reviews, citing exact record text behind each decision with automated human-in-the-loop escalation. | `Python` `FastAPI` `LangGraph` `Multi-Agent` |
-| [**EcoVate**](https://github.com/Sumitkc74/EcoVate-Insforge-x-Qoder-AI-Agent-Hackathon) | Circular-economy AI platform that analyzes uploaded item images and coordinates vision, research, and recommendation agents into verified step-by-step DIY upcycling plans. | `Next.js` `TypeScript` `Multi-Agent AI` `Insforge` |
-| [**LinguoAI**](https://github.com/Sumitkc74/LinguoAI) | AI-powered language learning mobile application featuring gamified lessons, voice chat with Google Gemini, progress tracking, YouTube recommendations, and smart scheduling. | `React Native` `Node.js` `Express` `MongoDB` `Gemini API` |
+| [**Learn to Drive**](https://github.com/Sumitkc74/learn_to_drive) | Learner, school, and admin platform for web and mobile: English/Nepali exam practice, school enrollment, course and private-lesson booking, waitlists, and Premium study tools. Booking runs in practice mode with simulated payments. [Live demo](https://learn-to-drive.onrender.com/) | `Laravel` `Flutter` `REST API` `PostgreSQL` `Gemini` |
+| [**Parallax-Eval**](https://github.com/Sumitkc74/Parallax-Eval) | English/Nepali LLM safety evaluation platform comparing model safety responses to equivalent prompts, with Judge/Critic/Arbiter evaluation and statistical analysis. Benchmark: 80/80 publishable pairs, harmful-refusal rate 0.80 in both languages (same-model judging). | `Flutter` `Python` `FastAPI` `LangGraph` `PostgreSQL` |
+| [**CarePolicyGuard**](https://github.com/Sumitkc74/CarePolicyGuard) | Policy-aware clinical coverage verification: deterministic rules plus local-LLM agents check clinical evidence against CMS Medicare coverage determinations (NCD/LCD). On 84 author-written synthetic development cases: 56-58 correct decisions, zero false approvals; uncertain cases defer to human review. | `FastAPI` `Python` `Local LLMs` `PHI Masking` |
+| [**MealMate.ai**](https://github.com/Sumitkc74/Mealmate.ai) | AI-powered meal planning platform: recipes, favorites, pantry, meal planner, grocery lists, and nutrition. Guests can try the non-AI features; their data migrates on sign-in. My contribution: RAG service, API connections, React pantry interface, assistant integration. [Live demo](https://mealmate-ai-three.vercel.app/) | `React` `Node.js` `FastAPI` `Docker` `Gemini` |
+| [**EcoVate**](https://github.com/Sumitkc74/EcoVate-Insforge-x-Qoder-AI-Agent-Hackathon) | AI-powered circular-economy reuse platform turning a packaging photo into a reuse plan through coordinated AI agents; completed DIY projects are verified from a photo showing the server-issued challenge code before points are awarded. My contribution: multi-agent coordination layer. [Live demo](https://ecovate-insforge-x-qoder-ai-agent-hackathon-sumit-70ea.vercel.app) | `Next.js` `TypeScript` `Multi-Agent AI` `Supabase` |
+| [**LinguoAI**](https://github.com/Sumitkc74/LinguoAI) | Interactive language tutor with an AI conversation partner, pronunciation feedback, and adaptive progress tracking. My contribution: Gemma/Ollama AI integration generating word, alphabet, and speaking cards with translations. | `React Native` `TypeScript` `Node.js` `MongoDB` |
+| [**AI-Powered Spam Detection**](https://github.com/Sumitkc74/Spam_Detection) | SMS spam classification benchmarking six models; deployed Linear SVM at 98.2% accuracy. My contribution: best-model analysis and GridSearchCV fine-tuning (5-fold, F1-scored). | `Python` `scikit-learn` `NLP` `TF-IDF` `SVM` |
+| [**Multi-Factor Auth System**](https://github.com/Sumitkc74/Multi-Factor-Auth-System) | Secure mobile sign-in with bcrypt password login and Duo Security SMS passcode verification. My contribution: Expo client and login flow, registration with MongoDB user storage, and Duo provisioning/SMS/OTP integration. | `Flask` `React Native` `MongoDB` `Duo Security` `bcrypt` |
 
 ---
 
@@ -145,8 +148,9 @@
 
 ### Certifications
 
-- **Microsoft Certified: Azure Administrator Associate**
-- **Microsoft Certified: Fabric Data Engineer Associate**
+- **Microsoft Certified: SQL AI Developer Associate** (DP-800) - [Verify credential](https://learn.microsoft.com/en-us/users/sumitkc74/credentials/7c8be37dc58c1dcf)
+- **Microsoft Certified: Fabric Data Engineer Associate** - [Verify credential](https://learn.microsoft.com/en-us/users/sumitkc74/credentials/f90cd8e1fa15fc6a)
+- **Microsoft Certified: Azure Administrator Associate** - [Verify credential](https://learn.microsoft.com/en-us/users/sumitkc74/credentials/68f3684e021dadd1)
 - **Microsoft Certified: Azure AI Fundamentals**
 - **Microsoft Certified: Azure Data Fundamentals**
 
@@ -155,8 +159,8 @@
 ### GitHub Activity & Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sumitkc74&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sumitkc74&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Sumitkc74&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sumitkc74&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </div>
 
 <div align="center">
