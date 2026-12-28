@@ -33,7 +33,7 @@
 ### About Me
 
 - Software engineer building production web platforms, cloud infrastructure, and AI-powered systems.
-- M.S. in Computer Science candidate at City University of Seattle (GPA: 4.0 / 4.0).
+- M.S. in Computer Science, City University of Seattle, completed December 2026 (GPA: 4.0 / 4.0). Backend, full-stack, and applied AI; available January 4, 2027.
 - Cloud Systems and Teaching Assistant supporting AWS lab environments for 500+ students.
 
 ---
@@ -106,11 +106,11 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Learn to Drive**](https://github.com/Sumitkc74/learn_to_drive) | Learner, school, and admin platform for web and mobile: English/Nepali exam practice, school enrollment, course and private-lesson booking, waitlists, and Premium study tools. Booking runs in practice mode with simulated payments. [Live demo](https://learn-to-drive.onrender.com/) | `Laravel` `Flutter` `REST API` `PostgreSQL` `Gemini` |
-| [**Parallax-Eval**](https://github.com/Sumitkc74/Parallax-Eval) | English/Nepali LLM safety evaluation platform comparing model safety responses to equivalent prompts, with Judge/Critic/Arbiter evaluation and statistical analysis. Benchmark: 80/80 publishable pairs, harmful-refusal rate 0.80 in both languages (same-model judging). | `Flutter` `Python` `FastAPI` `LangGraph` `PostgreSQL` |
-| [**CarePolicyGuard**](https://github.com/Sumitkc74/CarePolicyGuard) | Policy-aware clinical coverage verification: deterministic rules plus local-LLM agents check clinical evidence against CMS Medicare coverage determinations (NCD/LCD). On 84 author-written synthetic development cases: 56-58 correct decisions, zero false approvals; uncertain cases defer to human review. | `FastAPI` `Python` `Local LLMs` `PHI Masking` |
-| [**MealMate.ai**](https://github.com/Sumitkc74/Mealmate.ai) | AI-powered meal planning platform: recipes, favorites, pantry, meal planner, grocery lists, and nutrition. Guests can try the non-AI features; their data migrates on sign-in. My contribution: RAG service, API connections, React pantry interface, assistant integration. [Live demo](https://mealmate-ai-three.vercel.app/) | `React` `Node.js` `FastAPI` `Docker` `Gemini` |
-| [**EcoVate**](https://github.com/Sumitkc74/EcoVate-Insforge-x-Qoder-AI-Agent-Hackathon) | AI-powered circular-economy reuse platform turning a packaging photo into a reuse plan through coordinated AI agents; completed DIY projects are verified from a photo showing the server-issued challenge code before points are awarded. My contribution: multi-agent coordination layer. [Live demo](https://ecovate-insforge-x-qoder-ai-agent-hackathon-sumit-70ea.vercel.app) | `Next.js` `TypeScript` `Multi-Agent AI` `Supabase` |
+| [**Learn to Drive**](https://github.com/Sumitkc74/learn_to_drive) | Driving-school booking and licence-exam platform for Nepal. Laravel/PostgreSQL system with web and Flutter clients for learners, schools, instructors, and admins: 29 schools, lesson booking, class packages, and scheduling. Concurrent booking handled with transactions, constraints, and locks; 1,116 English/Nepali exam questions with timed mock tests and a Gemini tutor. Live in practice mode with simulated payments. [Live demo](https://learn-to-drive.sumitkc74.com.np) | `Laravel` `Flutter` `REST API` `PostgreSQL` `Gemini` |
+| [**CarePolicyGuard**](https://github.com/Sumitkc74/CarePolicyGuard) | Policy-aware clinical coverage verification engine. FastAPI system combining deterministic rules with local-LLM verification agents to check clinical evidence against CMS Medicare coverage determinations (NCD/LCD). v140 benchmark, 84 author-written synthetic cases: 59 correct, 25 referred to human review, 0 false approvals or denials. Not clinical or held-out validation. [Live demo](https://carepolicyguard.sumitkc74.com.np) | `FastAPI` `Python` `Deterministic Rule Engine` `Local LLMs` `PHI Masking` |
+| [**MealMate.ai**](https://github.com/Sumitkc74/Mealmate.ai) | AI-powered meal planning platform. Graduate course project (CS628) built with React, Node.js, and FastAPI: recipes, pantry, meal planner, grocery lists, and nutrition. My contribution: recipe retrieval service for the Gemini assistant, FastAPI-Express integration, and React pantry-suggestion interface. [Live demo](https://mealmate-ai.sumitkc74.com.np) | `React` `Node.js` `FastAPI` `Docker` `Gemini` |
+| [**Parallax-Eval**](https://github.com/Sumitkc74/Parallax-Eval) | English/Nepali LLM safety evaluation platform. Flutter/FastAPI platform comparing model safety with Judge/Critic/Arbiter evaluation and statistical analysis. Benchmark v2 (200 prompts comprising 100 English-Nepali pairs, GLM judge): harmful refusal 84% in both languages at baseline, 100% English / 98% Nepali with defences. [Live demo](https://parallax-eval.sumitkc74.com.np) | `Flutter` `Python` `FastAPI` `LangGraph` `PostgreSQL` |
+| [**EcoVate**](https://github.com/Sumitkc74/EcoVate-Insforge-x-Qoder-AI-Agent-Hackathon) | AI-powered circular-economy reuse platform. Team hackathon project built with Next.js, TypeScript, and Supabase that turns a packaging photo into a reuse plan through coordinated AI agents. My contribution: multi-agent coordination layer. [Live demo](https://ecovate.sumitkc74.com.np) | `Next.js` `TypeScript` `Multi-Agent AI` `Supabase` |
 | [**LinguoAI**](https://github.com/Sumitkc74/LinguoAI) | Interactive language tutor with an AI conversation partner, pronunciation feedback, and adaptive progress tracking. My contribution: Gemma/Ollama AI integration generating word, alphabet, and speaking cards with translations. | `React Native` `TypeScript` `Node.js` `MongoDB` |
 | [**AI-Powered Spam Detection**](https://github.com/Sumitkc74/Spam_Detection) | SMS spam classification benchmarking six models; deployed Linear SVM at 98.2% accuracy. My contribution: best-model analysis and GridSearchCV fine-tuning (5-fold, F1-scored). | `Python` `scikit-learn` `NLP` `TF-IDF` `SVM` |
 | [**Multi-Factor Auth System**](https://github.com/Sumitkc74/Multi-Factor-Auth-System) | Secure mobile sign-in with bcrypt password login and Duo Security SMS passcode verification. My contribution: Expo client and login flow, registration with MongoDB user storage, and Duo provisioning/SMS/OTP integration. | `Flask` `React Native` `MongoDB` `Duo Security` `bcrypt` |
@@ -139,7 +139,7 @@
 
 - **City University of Seattle** | Seattle, WA
   - Master of Science in Computer Science (GPA: 4.0 / 4.0)
-  - Dean's List: Winter 2025 - Spring 2026 | Expected Graduation: December 2026
+  - Dean's List: Winter 2025 - Spring 2026 | Completed December 2026
 - **Informatics College Pokhara (London Metropolitan University)** | Pokhara, Nepal
   - Bachelor of Science in Computing
   - AAA Scholarship Recipient | Top of the Cohort | March 2020 - December 2023
@@ -151,8 +151,8 @@
 - **Microsoft Certified: SQL AI Developer Associate** (DP-800) - [Verify credential](https://learn.microsoft.com/en-us/users/sumitkc74/credentials/7c8be37dc58c1dcf)
 - **Microsoft Certified: Fabric Data Engineer Associate** - [Verify credential](https://learn.microsoft.com/en-us/users/sumitkc74/credentials/f90cd8e1fa15fc6a)
 - **Microsoft Certified: Azure Administrator Associate** - [Verify credential](https://learn.microsoft.com/en-us/users/sumitkc74/credentials/68f3684e021dadd1)
-- **Microsoft Certified: Azure AI Fundamentals**
-- **Microsoft Certified: Azure Data Fundamentals**
+- **Microsoft Certified: Azure AI Fundamentals** - [Verify credential](https://www.credly.com/badges/5e0ca160-b099-4457-984e-a92bd6ecb379/public_url)
+- **Microsoft Certified: Azure Data Fundamentals** - [Verify credential](https://www.credly.com/badges/c15d5660-3b02-413a-aaa0-9931afd0156f/public_url)
 
 ---
 
